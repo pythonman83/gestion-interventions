@@ -1,0 +1,62 @@
+LICENCE D'UTILISATION ET DE REDISTRIBUTION (PROJET SPA INTERVENTIONS)
+========================================================================
+
+Version 1.0 — Juillet 2026
+Éditeur original : Ondea Web Studio
+
+En consultant, modifiant, installant ou redistribuant ce code source 
+(comprenant l'application monopage 'index.html', ses scripts, correctifs et données d'accompagnement), 
+vous acceptez pleinement et sans réserve les conditions d'usage et de redistribution suivantes.
+
+1. AUTORISATIONS DE DÉMONSTRATION ET D'ÉVALUATION
+------------------------------------------------
+L'utilisation de cette Application Monopage (SPA) est autorisée à titre gratuit exclusivement 
+à des fins de démonstration technique, d'évaluation, de test ou de présentation de compétences de développement.
+
+Vous êtes autorisé à exécuter l'application localement dans n'importe quel navigateur web moderne.
+
+2. LOGICIELS TIERS ET BIBLIOTHÈQUES EMBARKÉES
+---------------------------------------------
+Cette application utilise et intègre par liens externes ou CDN des composants tiers 
+(notamment Leaflet pour la cartographie, Chart.js pour les graphiques, et Tailwind CSS/DaisyUI pour l'interface). 
+L'usage de ces composants reste régi par leurs licences open source respectives (généralement MIT ou BSD). 
+La présente licence ne se substitue pas à ces licences tierces.
+
+3. RESTRICTIONS DE PRODUCTION ET D'USAGE COMMERCIAL
+---------------------------------------------------
+COMMERCIALISATION : 
+Toute vente, sous-licence ou exploitation commerciale de cette application, 
+sous sa forme originale ou modifiée, est STRICTEMENT INTERDITE sans l'accord écrit préalable d'Ondea Web Studio.
+
+PRODUCTION : 
+Cette application étant fournie comme une démonstration (utilisant le stockage local 'localStorage' et des mocks), 
+elle n'est pas conçue pour une utilisation en environnement de production réelle 
+ou commerciale sans sécurisation préalable. 
+Toute mise en ligne à des fins de production professionnelle s'effectue sous la seule responsabilité de l'utilisateur.
+
+4. CONDITIONS DE MODIFICATION ET DE REDISTRIBUTION
+--------------------------------------------------
+Vous êtes autorisé à modifier, cloner et redistribuer le code de cette démonstration 
+(par exemple sur des plateformes publiques de partage de code comme GitHub ou GitLab) aux conditions impératives suivantes :
+
+CONSERVATION DES MENTIONS : 
+Vous devez impérativement conserver la mention de l'auteur original ("Ondea Web Studio") 
+ainsi que l'ensemble des commentaires techniques et des identifiants de correctifs 
+(ex: Correctif D-04, D-05, D-06) inclus dans le fichier original.
+
+LOGO ET IDENTITÉ : 
+Sauf accord exprès, l'utilisation de l'identité visuelle ou de la marque "Ondea" 
+à des fins promotionnelles autres que la mention de la paternité de l'œuvre originale est interdite.
+REPRODUCTION DE LA LICENCE : 
+Le présent fichier LICENCE.txt doit obligatoirement être inclus dans toute copie ou redistribution substantielle de l'application.
+
+5. EXCLUSION DE GARANTIE ET LIMITATION DE RESPONSABILITÉ
+--------------------------------------------------------
+CE LOGICIEL EST FOURNI « EN L'ÉTAT », SANS GARANTIE D'AUCUNE SORTE, EXPRESSE OU IMPLICITE, 
+Y COMPRIS MAIS SANS S'Y LIMITER, LES GARANTIES DE QUALITÉ MARCHANDE, 
+D'ADÉQUATION À UN USAGE PARTICULIER ET DE NON-CONTREFAÇON. 
+
+EN AUCUN CAS LES AUTEURS OU TITULAIRES DES DROITS D'AUTEUR NE POURRONT ÊTRE TENUS 
+POUR RESPONSABLES D'UNE QUELCONQUE RÉCLAMATION, DOMMAGE OU AUTRE RESPONSABILITÉ, 
+QUE CE SOIT DANS LE CADRE D'UN CONTRAT, D'UN DÉLIT OU AUTREMENT, DÉCOULANT DE, 
+EN RELATION AVEC LE LOGICIEL OU L'UTILISATION OU AUTRES MANIPULATIONS DU LOGICIEL.

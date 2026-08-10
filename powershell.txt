@@ -1,0 +1,3 @@
+cd "C:\Users\FORMATION 2022_\Documents\0-appli-ges-inter\1-Partie-front\ges-inter-infomaticiens"
+
+Start-Process index.html
